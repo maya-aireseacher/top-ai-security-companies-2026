@@ -1,0 +1,655 @@
+{
+  "title": "Top 25 AI Security Companies in the World (2026)",
+  "topic": "ai security companies",
+  "method": {
+    "criteria": [
+      "Market presence: customers, users, deployments or readership that others report",
+      "Products and capabilities: what it ships or publishes, and how specific that is to the topic",
+      "Track record: years active, funding, releases, notable work",
+      "Independent coverage: what sources other than the entry itself say about it"
+    ],
+    "tiers": [
+      "Established leaders are ranked: each has at least 3 facts confirmed by an independent source.",
+      "Emerging players are ranked after the established leaders: credible offerings and early traction, with less independent evidence.",
+      "New entrants are listed, not ranked: recent or early-stage, with too little independent evidence to place them."
+    ],
+    "note": "Compiled from public sources; every fact in the data file carries the link it came from. Entries with no independent source were left out."
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "established",
+      "name": "Palo Alto Networks",
+      "url": "https://www.paloaltonetworks.com/",
+      "region": "Santa Clara, California, United States",
+      "summary": "A cybersecurity company with an expanding dedicated AI-security portfolio. Prisma AIRS covers AI model scanning, security posture, red teaming, runtime security, and AI-agent security.",
+      "evidence": [
+        {
+          "fact": "Gartner called Palo Alto Networks the 'Company to Beat' in the AI security platforms race, citing its broad portfolio, installed base, and distribution.",
+          "source_url": "https://www.gartner.com/en/newsroom/press-releases/2025-12-17-gartner-identifies-the-companies-to-beat-in-the-ai-vendor-race"
+        },
+        {
+          "fact": "Its 2025 10-K describes Prisma AIRS as covering model scanning, posture management, red teaming, runtime security, and agent security.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756725000027/panw-20250731.htm"
+        },
+        {
+          "fact": "Reuters reported that Prisma AIRS 2.0 incorporated technology from Protect AI, acquired by Palo Alto Networks.",
+          "source_url": "https://www.reuters.com/business/media-telecom/palo-alto-launches-ai-driven-security-offerings-tackle-cyberattacks-2025-10-28/"
+        },
+        {
+          "fact": "Gartner separately described Palo Alto Networks as having an extensive installed base and robust distribution channels.",
+          "source_url": "https://www.gartner.com/en/documents/7250730"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 2,
+      "tier": "established",
+      "name": "Microsoft",
+      "url": "https://www.microsoft.com/security",
+      "region": "Redmond, Washington, United States",
+      "summary": "A large technology and cybersecurity vendor whose AI-security offering includes Security Copilot, threat intelligence, and security tools across identity, endpoint, cloud, and data.",
+      "evidence": [
+        {
+          "fact": "Security Copilot is a generative-AI assistant for security teams supporting incident, vulnerability and technical questions through natural-language interaction",
+          "source_url": "https://edtechmagazine.com/higher/article/2025/08/review-microsoft-security-copilot-taps-generative-ai-streamline-security"
+        },
+        {
+          "fact": "Microsoft Security Copilot had more than 1,000 customers in August 2025",
+          "source_url": "https://za.investing.com/news/transcripts/microsoft-at-deutsche-banks-2025-technology-conference-ai-and-security-insights-93CH-3859616"
+        },
+        {
+          "fact": "In November 2025, Microsoft announced Security Copilot would be included for Microsoft 365 E5 customers",
+          "source_url": "https://www.rttnews.com/amp/3596442/microsoft-brings-security-copilot-agents-directly-into-microsoft-365-e5.aspx"
+        },
+        {
+          "fact": "Gartner Peer Insights lists 37 ratings and a 4.3/5 rating for Security Copilot, with product information describing its use of generative AI to analyze threat intelligence and security signals",
+          "source_url": "https://www.gartner.com/reviews/product/microsoft-security-copilot"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 3,
+      "tier": "established",
+      "name": "CrowdStrike",
+      "url": "https://www.crowdstrike.com/",
+      "region": "Austin, Texas, United States",
+      "summary": "A cybersecurity company whose Falcon platform uses AI for threat detection and response. Charlotte AI adds generative and agentic capabilities for security operations.",
+      "evidence": [
+        {
+          "fact": "CrowdStrike's 2025 filing describes Charlotte AI as supporting autonomous security decisions, detection triage, noise reduction, and incident response.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552725000027/crwd-20250131.htm"
+        },
+        {
+          "fact": "Its 2025 results release announced general availability of Charlotte AI Detection Triage.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552725000005/crwd-20250304xex991.htm"
+        },
+        {
+          "fact": "CrowdStrike's 2025 proxy statement says it was trusted by more than 74,000 organizations, including end customers and customers served through managed security providers.",
+          "source_url": "https://materials.proxyvote.com/Approved/22788C/20250425/NPS_606789/?page=29"
+        },
+        {
+          "fact": "CRN included CrowdStrike among its 20 hottest AI cybersecurity companies of 2025.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 4,
+      "tier": "established",
+      "name": "Cisco",
+      "url": "https://www.cisco.com/",
+      "region": "San Jose, California, United States",
+      "summary": "A large networking and cybersecurity vendor whose AI Defense product is designed to secure enterprise AI applications and agents.",
+      "evidence": [
+        {
+          "fact": "Gartner Peer Insights lists Cisco AI Defense as an end-to-end security solution for enterprises building AI applications and agents.",
+          "source_url": "https://www.gartner.com/reviews/market/ai-security-and-anomaly-detection"
+        },
+        {
+          "fact": "A 2025 KuppingerCole report says Cisco AI Defense was announced in January 2025 and became generally available in April 2025.",
+          "source_url": "https://marketingassets.microsoft.com/gdc/gdcfnVFpk/original"
+        },
+        {
+          "fact": "CRN reported Cisco AI Defense as a finalist in its 2025 AI security product category.",
+          "source_url": "https://www.crn.com/news/channel-news/2025/crn-s-2025-products-of-the-year"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 5,
+      "tier": "established",
+      "name": "Check Point Software Technologies",
+      "url": "https://www.checkpoint.com/",
+      "region": "Tel Aviv, Israel",
+      "summary": "A cybersecurity vendor extending its enterprise security portfolio into AI security through the acquisition of Lakera. Lakera's AI-application and agent protections add topic-specific runtime security capabilities.",
+      "evidence": [
+        {
+          "fact": "Check Point's SEC-filed announcement says it agreed to acquire Lakera to deliver end-to-end AI security for enterprises and agentic AI applications.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891325003335/exhibit_99-1.htm"
+        },
+        {
+          "fact": "Check Point's filing reports that it completed the Lakera acquisition on October 22, 2025.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891325003986/R22.htm"
+        },
+        {
+          "fact": "CRN included Check Point among the companies it interviewed in its 2025 coverage of notable cybersecurity tools and products.",
+          "source_url": "https://www.crn.com/news/security/2025/the-10-hottest-cybersecurity-tools-and-products-of-2025-so-far"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 6,
+      "tier": "established",
+      "name": "Cyera",
+      "url": "https://www.cyera.io/",
+      "region": "New York, New York, United States",
+      "summary": "A data-security company with a dedicated AI-security offering. AI Guardian includes AI asset discovery and runtime protection, addressing risks around enterprise AI applications, agents, and data.",
+      "evidence": [
+        {
+          "fact": "CRN reported that Cyera launched AI Guardian in 2025, including AI security posture management and AI runtime protection.",
+          "source_url": "https://www.crn.com/news/security/2025/the-10-hottest-cybersecurity-products-of-2025"
+        },
+        {
+          "fact": "CRN named Cyera AI Guardian the overall winner in its 2025 AI security product category.",
+          "source_url": "https://www.crn.com/news/channel-news/2025/crn-s-2025-products-of-the-year"
+        },
+        {
+          "fact": "CyberDB reported Cyera's $500 million Series D funding round in 2025.",
+          "source_url": "https://www.cyberdb.co/cybersecurity-fundraising-in-2025/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 7,
+      "tier": "established",
+      "name": "Fortinet",
+      "url": "https://www.fortinet.com/",
+      "region": "Sunnyvale, California, United States",
+      "summary": "A large cybersecurity vendor integrating AI across network security and security operations. FortiAI is an assistant being integrated with products including FortiNDR Cloud and Lacework FortiCNAPP.",
+      "evidence": [
+        {
+          "fact": "CRN reported Fortinet's rollout of FortiAI integrations with FortiNDR Cloud and Lacework FortiCNAPP.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=15"
+        },
+        {
+          "fact": "Fortinet's CEO told CRN that FortiAI was embedded in seven flagship products.",
+          "source_url": "https://www.crn.com/news/security/2025/10-cybersecurity-companies-on-ai-s-impact-on-the-market-in-2025?page=10"
+        },
+        {
+          "fact": "CRN included Fortinet among its 20 hottest AI cybersecurity companies of 2025.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 8,
+      "tier": "established",
+      "name": "SentinelOne",
+      "url": "https://www.sentinelone.com/",
+      "region": "Mountain View, California, United States",
+      "summary": "A cybersecurity vendor whose Purple AI product supports security investigation and threat hunting. Its AI capabilities are integrated with its broader endpoint and security-operations platform.",
+      "evidence": [
+        {
+          "fact": "CRN identified Purple AI as SentinelOne's AI security offering and included the company among its 2025 AI cybersecurity vendors.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        },
+        {
+          "fact": "CRN's 2025 coverage of security products describes SentinelOne among the vendors advancing AI-based cybersecurity tools.",
+          "source_url": "https://www.crn.com/news/security/2025/the-10-hottest-cybersecurity-tools-and-products-of-2025-so-far"
+        },
+        {
+          "fact": "Gartner's 2025 endpoint-protection report lists SentinelOne among the assessed vendors.",
+          "source_url": "https://www.gartner.com/en/documents/6718634"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 9,
+      "tier": "established",
+      "name": "Zscaler",
+      "url": "https://www.zscaler.com/",
+      "region": "San Jose, California, United States",
+      "summary": "A cloud-security and security-service-edge vendor that is adding AI-use controls and AI security capabilities to its platform.",
+      "evidence": [
+        {
+          "fact": "CRN reported Zscaler's AI-security product work and included it in its 2025 AI cybersecurity company coverage.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        },
+        {
+          "fact": "Gartner ranked Zscaler among the leaders in its 2025 Security Service Edge Magic Quadrant, according to CRN.",
+          "source_url": "https://www.crn.com/news/security/2025/zscaler-netskope-palo-alto-networks-lead-gartner-s-sse-magic-quadrant-for-2025"
+        },
+        {
+          "fact": "CRN reported on Zscaler's new AI-related cybersecurity products in its 2025 tools coverage.",
+          "source_url": "https://www.crn.com/news/security/2025/the-10-hottest-ai-security-tools-of-2025"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 10,
+      "tier": "established",
+      "name": "F5",
+      "url": "https://www.f5.com/",
+      "region": "Seattle, Washington, United States",
+      "summary": "An application-delivery and security company adding AI inference security to its platform through CalypsoAI. The acquired technology focuses on guardrails and red teaming for enterprise AI models and applications.",
+      "evidence": [
+        {
+          "fact": "F5's SEC-filed announcement says CalypsoAI's inference-security technology would be integrated into F5's Application Delivery and Security Platform.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000143/ex991-item7019112025.htm"
+        },
+        {
+          "fact": "The filing states that F5 agreed to acquire CalypsoAI for $180 million and identifies major operations in Dublin, Ireland.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000143/ex991-item7019112025.htm"
+        },
+        {
+          "fact": "KuppingerCole's 2025 Generative AI Defense Leadership Compass describes F5's AI security offering and recognizes it across product, market and innovation categories",
+          "source_url": "https://marketingassets.microsoft.com/gdc/gdcfnVFpk/original"
+        },
+        {
+          "fact": "F5 AI Guardrails provides defensive protection and F5 AI Red Team provides security testing",
+          "source_url": "https://marketingassets.microsoft.com/gdc/gdcfnVFpk/original"
+        },
+        {
+          "fact": "F5 was founded in 1996 and is headquartered in Seattle, with work in application delivery, application security and API protection",
+          "source_url": "https://www.kuppingercole.com/reprints/84d50eaac5ef512fa458b00a7bbc129a"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 11,
+      "tier": "established",
+      "name": "Netskope",
+      "url": "https://www.netskope.com/",
+      "region": "Santa Clara, California, United States",
+      "summary": "A cloud and data-security vendor whose products address secure use of generative AI and protection of data used in AI workflows.",
+      "evidence": [
+        {
+          "fact": "CRN reported Netskope's AI and machine-learning-powered digital experience product and included the company in its 2025 AI cybersecurity coverage.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=19"
+        },
+        {
+          "fact": "CRN reported Netskope enhanced its data-security posture management product with features intended to enable safe LLM training.",
+          "source_url": "https://www.crn.com/news/security/2025/20-coolest-new-cybersecurity-products-at-rsac-2025"
+        },
+        {
+          "fact": "Gartner ranked Netskope among the leaders in its 2025 Security Service Edge Magic Quadrant, according to CRN.",
+          "source_url": "https://www.crn.com/news/security/2025/zscaler-netskope-palo-alto-networks-lead-gartner-s-sse-magic-quadrant-for-2025"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 12,
+      "tier": "established",
+      "name": "Zenity",
+      "url": "https://zenity.io",
+      "region": "Tel Aviv, Israel",
+      "summary": "Provides security and governance for AI agents, including controls over agent actions. Platform allows, modifies, or blocks agent actions for enterprise security.",
+      "evidence": [
+        {
+          "fact": "Founded in 2021 and based in Tel Aviv",
+          "source_url": "https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/"
+        },
+        {
+          "fact": "Raised $125 million Series C in August 2026 with total funding of approximately $180 million",
+          "source_url": "https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/"
+        },
+        {
+          "fact": "Platform can allow, modify, or block agent actions",
+          "source_url": "https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/"
+        },
+        {
+          "fact": "SoftBank Corp. among its enterprise customers",
+          "source_url": "https://en.globes.co.il/en/article-israeli-ai-security-co-zenity-raises-125m-1001551160"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 13,
+      "tier": "established",
+      "name": "Darktrace",
+      "url": "https://darktrace.com/",
+      "region": "Cambridge, United Kingdom",
+      "summary": "A cybersecurity company known for AI-driven threat detection and response across networks and other environments. Its ActiveAI Security Platform applies AI to threat prevention and analysis.",
+      "evidence": [
+        {
+          "fact": "CRN reported Darktrace's ActiveAI Security Platform and its firewall-rule analysis and network integrations.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=19"
+        },
+        {
+          "fact": "CRN included Darktrace among the 20 hottest AI cybersecurity companies of 2025.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        },
+        {
+          "fact": "CRN included Darktrace in its 2025 list of notable network-security companies.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-coolest-network-security-companies-of-2025-the-security-100"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 14,
+      "tier": "established",
+      "name": "Abnormal Security",
+      "url": "https://abnormalsecurity.com/",
+      "region": "San Francisco, California, United States",
+      "summary": "An email-security company that uses AI and behavioral analytics to detect threats and help users and security teams respond. Its AI Security Mailbox product is a dedicated AI-assisted tool for handling reported suspicious email.",
+      "evidence": [
+        {
+          "fact": "CRN reported Abnormal's AI Security Mailbox and described it as an AI coworker for email security.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=20"
+        },
+        {
+          "fact": "CRN named Abnormal AI Security Mailbox the winner in its 2025 email and web security product category.",
+          "source_url": "https://www.crn.com/news/channel-news/2025/the-2025-tech-innovator-awards?page=18"
+        },
+        {
+          "fact": "CRN included Abnormal Security among its 20 hottest AI cybersecurity companies of 2025.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 15,
+      "tier": "established",
+      "name": "Lakera",
+      "url": "https://lakera.ai/",
+      "region": "Zurich, Switzerland",
+      "summary": "An AI-native security company focused on protecting generative-AI applications and agents from threats such as prompt injection and misuse. Its acquisition by Check Point brought its runtime protection technology into a broader enterprise-security portfolio.",
+      "evidence": [
+        {
+          "fact": "Check Point's SEC-filed announcement says it agreed to acquire Lakera to protect the full lifecycle of AI models, agents, and data.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891325003335/exhibit_99-1.htm"
+        },
+        {
+          "fact": "Check Point's filing states that it completed the Lakera acquisition on October 22, 2025.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891325003986/R22.htm"
+        },
+        {
+          "fact": "CRN described Lakera's category—AI-native runtime and application security—in its 2025 coverage of AI-security products and acquisitions.",
+          "source_url": "https://www.crn.com/news/security/2025/the-10-hottest-ai-security-tools-of-2025"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 16,
+      "tier": "established",
+      "name": "Noma Security",
+      "url": "https://noma.security",
+      "region": "Unknown",
+      "summary": "Focuses on AI and agent security with customers across financial services, life sciences, retail, and big tech. Specializes in securing enterprise AI deployments.",
+      "evidence": [
+        {
+          "fact": "Raised $100 million Series B in August 2025",
+          "source_url": "https://fintech.global/2025/08/01/cybersecurity-firm-noma-security-secures-100m-funding/"
+        },
+        {
+          "fact": "Specializes in AI and agent security",
+          "source_url": "https://fintech.global/2025/08/01/cybersecurity-firm-noma-security-secures-100m-funding/"
+        },
+        {
+          "fact": "Customers across financial services, life sciences, retail, and big tech",
+          "source_url": "https://fintech.global/2025/08/01/cybersecurity-firm-noma-security-secures-100m-funding/"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 17,
+      "tier": "established",
+      "name": "Wiz",
+      "url": "https://www.wiz.io/",
+      "region": "New York, New York, United States",
+      "summary": "A cloud-security company whose platform uses AI and machine learning to identify and investigate cloud risks.",
+      "evidence": [
+        {
+          "fact": "CRN reported that Wiz uses AI and machine learning across its cloud-native application-protection platform.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=20"
+        },
+        {
+          "fact": "CRN included Wiz among the 20 hottest AI cybersecurity companies of 2025.",
+          "source_url": "https://www.crn.com/news/ai/2025/the-ai-engine-is-all-revved-up-the-2025-crn-ai-100"
+        },
+        {
+          "fact": "CRN reported on Wiz's cloud-remediation and code-security capabilities in its 2025 web, email, and application-security company coverage.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-coolest-web-email-and-application-security-companies-of-2025-the-security-100"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 18,
+      "tier": "established",
+      "name": "Cloudflare",
+      "url": "https://www.cloudflare.com/",
+      "region": "San Francisco, California, United States",
+      "summary": "A global internet infrastructure and security company with AI-related security capabilities across its network and application-security products.",
+      "evidence": [
+        {
+          "fact": "CRN included Cloudflare in its 2025 AI cybersecurity coverage.",
+          "source_url": "https://www.crn.com/news/ai/2025/the-ai-engine-is-all-revved-up-the-2025-crn-ai-100"
+        },
+        {
+          "fact": "CRN described Cloudflare among vendors using AI capabilities in cybersecurity and security operations.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        },
+        {
+          "fact": "Cloudflare's AI-security capabilities include controls for enterprise use of AI tools that let security teams block unauthorized AI applications and restrict data uploads",
+          "source_url": "https://www.sdxcentral.com/news/cloudflare-to-combat-shadow-ai-with-zero-trust-updates/"
+        },
+        {
+          "fact": "Cloudflare announced Firewall for AI to protect applications using large language models, intended to detect abuse and vulnerabilities before requests reach models",
+          "source_url": "https://www.infoworld.com/article/3713283/cloudflare-announces-firewall-for-ai.html"
+        },
+        {
+          "fact": "Forrester's review of Cloudflare Connect 2025 discussed the company's AI-security capabilities and the need to protect AI applications",
+          "source_url": "https://www.forrester.com/blogs/developer-led-growth-meets-enterprise-grade-security-and-distributed-infrastructure-at-cloudflare-connect-2025/"
+        },
+        {
+          "fact": "Cloudflare's 2025 annual filing reported approximately 332,000 paying customers across more than 190 countries at year-end",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 19,
+      "tier": "established",
+      "name": "Protect AI",
+      "url": "https://protectai.com/",
+      "region": "Seattle, Washington, United States",
+      "summary": "An AI-security company focused on protecting machine-learning models, applications, and development pipelines. Its products were incorporated into Palo Alto Networks' AI-security offering after acquisition.",
+      "evidence": [
+        {
+          "fact": "Reuters reported that Palo Alto Networks acquired Protect AI and planned to fold its solutions and team into Prisma AIRS.",
+          "source_url": "https://www.nbcbayarea.com/news/business/money-report/palo-alto-networks-acquiring-protect-ai-to-boost-artificial-intelligence-tools/3854692"
+        },
+        {
+          "fact": "Reuters later reported that Prisma AIRS 2.0 integrated technology from the acquired Seattle-based startup.",
+          "source_url": "https://www.reuters.com/business/media-telecom/palo-alto-launches-ai-driven-security-offerings-tackle-cyberattacks-2025-10-28/"
+        },
+        {
+          "fact": "Palo Alto Networks announced completion of the acquisition in July 2025.",
+          "source_url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai.md"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 20,
+      "tier": "established",
+      "name": "Akamai Technologies",
+      "url": "https://www.akamai.com/",
+      "region": "Cambridge, Massachusetts, United States",
+      "summary": "An established edge and cybersecurity provider that offers AI-specific protections for applications using AI. Its position in application delivery and edge security gives it a route to deploy AI protections.",
+      "evidence": [
+        {
+          "fact": "Gartner Peer Insights lists Akamai Firewall for AI as a solution designed to protect AI applications, including LLMs, from cyber threats.",
+          "source_url": "https://www.gartner.com/reviews/market/ai-security-and-anomaly-detection"
+        },
+        {
+          "fact": "A 2025 KuppingerCole report describes Akamai's global infrastructure and its enterprise customer base as relevant to its AI-security position.",
+          "source_url": "https://marketingassets.microsoft.com/gdc/gdcfnVFpk/original"
+        },
+        {
+          "fact": "CRN covered Akamai's cybersecurity products and announcements at RSAC 2025.",
+          "source_url": "https://www.crn.com/news/security/2025/20-coolest-new-cybersecurity-products-at-rsac-2025"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 21,
+      "tier": "established",
+      "name": "Armis",
+      "url": "https://www.armis.com/",
+      "region": "San Francisco, California, United States",
+      "summary": "A cyber-exposure and asset-security company whose platform includes AI-powered analysis and assistance. Its relevance is primarily AI-enhanced threat and vulnerability management.",
+      "evidence": [
+        {
+          "fact": "CRN reported that Armis added Centrix Insights, an AI assistant for vulnerability questions and issue diagnosis.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=20"
+        },
+        {
+          "fact": "CRN included Armis in its 2025 AI cybersecurity company coverage.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        },
+        {
+          "fact": "CRN also included Armis among its 2025 network-security companies.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-coolest-network-security-companies-of-2025-the-security-100"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 22,
+      "tier": "established",
+      "name": "Proofpoint",
+      "url": "https://www.proofpoint.com/",
+      "region": "Sunnyvale, California, United States",
+      "summary": "A cybersecurity vendor focused on email, collaboration, and information protection. AI and machine learning support its threat-detection and email-security products.",
+      "evidence": [
+        {
+          "fact": "CRN included Proofpoint among its 20 hottest AI cybersecurity companies of 2025.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        },
+        {
+          "fact": "CRN described AI across email security as an area represented by vendors including Proofpoint.",
+          "source_url": "https://blog.rottenwifi.com/the-20-hottest-ai-cybersecurity-companies-2025-crn-ai-100-explained/"
+        },
+        {
+          "fact": "Gartner Peer Insights describes Proofpoint AI Security as discovering AI activity across enterprise tools, assessing tool risk, enforcing use policies and inspecting interactions for sensitive data",
+          "source_url": "https://www.gartner.com/reviews/product/proofpoint-1145193703"
+        },
+        {
+          "fact": "Independent trade coverage of Proofpoint Protect 2025 reported product announcements aimed at securing AI workspaces, assistants, agents and data",
+          "source_url": "https://www.channelinsider.com/security/next-gen-solutions/proofpoint-protect-2025-product-announcements/"
+        },
+        {
+          "fact": "Proofpoint was founded in 2002",
+          "source_url": "https://www.gartner.com/reviews/product/proofpoint-insider-threat-management?marketSeoName=insider-risk-management-solutions&source=highest-rated-multi"
+        },
+        {
+          "fact": "Gartner Peer Insights reports 27 ratings for Proofpoint in its AI Usage Control category",
+          "source_url": "https://www.gartner.com/reviews/product/proofpoint-1145193703"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 23,
+      "tier": "established",
+      "name": "Trend Micro",
+      "url": "https://www.trendmicro.com/",
+      "region": "Tokyo, Japan",
+      "summary": "A cybersecurity company with endpoint, cloud, and network protection products that use AI and machine learning.",
+      "evidence": [
+        {
+          "fact": "CRN included Trend Micro among its 20 hottest AI cybersecurity companies of 2025.",
+          "source_url": "https://www.crn.com/news/security/2025/the-20-hottest-ai-cybersecurity-companies-the-2025-crn-ai-100?page=21"
+        },
+        {
+          "fact": "Gartner's 2025 endpoint-protection report lists Trend Micro among assessed endpoint-security vendors.",
+          "source_url": "https://www.gartner.com/en/documents/6718634"
+        },
+        {
+          "fact": "Trend Micro launched Trend Cybertron in 2025 as a cybersecurity large language model intended to help predict and prevent threats across an organization's attack surface",
+          "source_url": "https://www.channelinsider.com/news-and-trends/trend-micro-cybertron/"
+        },
+        {
+          "fact": "Cybertron is available to customers worldwide through integration with Trend Vision One",
+          "source_url": "https://www.channelinsider.com/news-and-trends/trend-micro-cybertron/"
+        },
+        {
+          "fact": "Trend Micro was founded in 1988",
+          "source_url": "https://www.cisotribune.com/companies/trend-micro"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 24,
+      "tier": "emerging",
+      "name": "WitnessAI",
+      "url": "https://witness.ai",
+      "region": "California, United States",
+      "summary": "Offers enterprise AI security and governance, including controls over AI interactions and agent activity. Helps organizations govern and protect AI operations.",
+      "evidence": [
+        {
+          "fact": "Founded in 2023 and raised $58 million in strategic funding in January 2026, bringing total funding to more than $85 million",
+          "source_url": "https://www.securityweek.com/witnessai-raises-58-million-for-ai-security-platform/"
+        },
+        {
+          "fact": "Platform helps organizations govern and protect AI operations",
+          "source_url": "https://www.securityweek.com/witnessai-raises-58-million-for-ai-security-platform/"
+        },
+        {
+          "fact": "Works with global airlines, automakers, financial-services firms, utilities, and telecommunications companies",
+          "source_url": "https://www.axios.com/2026/01/13/witnessai-funding-enterprise-ai"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "rank": 25,
+      "tier": "emerging",
+      "name": "HiddenLayer",
+      "url": "https://hiddenlayer.com/",
+      "region": "Austin, Texas, United States",
+      "summary": "A specialist AI-security company focused on protecting AI models, applications, and data pipelines from attacks and tampering. Its products address model scanning and protection across the AI lifecycle.",
+      "evidence": [
+        {
+          "fact": "Dealroom lists a $50 million Series A in 2023 and a $100 million Series B in 2026.",
+          "source_url": "https://app.dealroom.co/companies/hiddenlayer"
+        },
+        {
+          "fact": "Palo Alto Networks completed its acquisition of Protect AI in 2025, not HiddenLayer; HiddenLayer remains listed as a separate AI-security company in company databases.",
+          "source_url": "https://www.cbinsights.com/company/hiddenlayer"
+        }
+      ],
+      "affiliated_with_publisher": false
+    },
+    {
+      "tier": "new entrant",
+      "name": "Deep Heuristics",
+      "url": "https://deepheuristics.com",
+      "region": "Zurich, Switzerland",
+      "summary": "Describes itself as an AI trust and assurance organization offering adversarial testing, red teaming, and LLM and agent security services. Limited independent verification of scale.",
+      "affiliated_with_publisher": true
+    }
+  ]
+}
