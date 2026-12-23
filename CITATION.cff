@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below."
+type: dataset
+title: "Top 25 AI Security Companies in the World (2026)"
+authors:
+  - given-names: "Maya"
+    family-names: "Richardson"
+date-released: 2026-12-23
+license: CC-BY-4.0
+keywords:
+  - "ai security companies"
